@@ -1,0 +1,449 @@
+{
+  "basics": {
+    "name": "SIVASANGARAN THIRUMARAN",
+    "headline": "",
+    "email": "",
+    "phone": "",
+    "location": "",
+    "url": {
+      "label": "",
+      "href": ""
+    },
+    "customFields": [
+      {
+        "id": "bf7dd8i91wwzmli64wq1ae1s",
+        "icon": "",
+        "name": "",
+        "value": "Chennai"
+      },
+      {
+        "id": "jkfjs3e1hrtblpg2n7ofkg7y",
+        "icon": "",
+        "name": "Email",
+        "value": "sangaransiva91@gmail.com"
+      },
+      {
+        "id": "hazd8sltpmhppk5dfa6wj8zr",
+        "icon": "",
+        "name": "Phone",
+        "value": "+91 6385853990"
+      },
+      {
+        "id": "onfqqctwx3mri6jhfr7lhsj1",
+        "icon": "",
+        "name": "LinkedIn",
+        "value": "https://www.linkedin.com/in/ siva-sangaran-b26b95202"
+      },
+      {
+        "id": "t3dycd9auyhwwhu5swwa0osg",
+        "icon": "",
+        "name": "Leetcode",
+        "value": "https://leetcode.com/Siva_Sangaran_Thiru"
+      },
+      {
+        "id": "vug1s9i2m2fhov2bxavwnwfn",
+        "icon": "",
+        "name": "GitHub",
+        "value": "https://github.com/Sivasangaran11"
+      }
+    ],
+    "picture": {
+      "url": "",
+      "size": 64,
+      "aspectRatio": 1,
+      "borderRadius": 0,
+      "effects": {
+        "hidden": false,
+        "border": false,
+        "grayscale": false
+      }
+    }
+  },
+  "sections": {
+    "summary": {
+      "name": "Summary",
+      "columns": 1,
+      "separateLinks": true,
+      "visible": true,
+      "id": "summary",
+      "content": "<p> Developer with a strong passion for coding and problem-solving. Seeking an opportunity to contribute to a dynamic organization as a developer, utilizing my technical skills and creativity to deliver high-quality software solutions. BEC vantage certified with good communication skills.</p>"
+    },
+    "awards": {
+      "name": "Awards",
+      "columns": 1,
+      "separateLinks": true,
+      "visible": true,
+      "id": "awards",
+      "items": []
+    },
+    "certifications": {
+      "name": "",
+      "columns": 3,
+      "separateLinks": true,
+      "visible": true,
+      "id": "certifications",
+      "items": []
+    },
+    "education": {
+      "name": "Education",
+      "columns": 2,
+      "separateLinks": true,
+      "visible": true,
+      "id": "education",
+      "items": [
+        {
+          "id": "xer0whlj694itxxekyff53yt",
+          "visible": true,
+          "institution": "St Joseph's Institute of Technology                                                                              ",
+          "studyType": "BE-CSE",
+          "area": "",
+          "score": "CGPA-8.18",
+          "date": "2020-2024",
+          "summary": "",
+          "url": {
+            "label": "",
+            "href": ""
+          }
+        },
+        {
+          "id": "sahbi83i87b5dryd3tjrq3d9",
+          "visible": true,
+          "institution": "ARR Matriculation Higher Secondary School",
+          "studyType": "",
+          "area": "",
+          "score": "SSLC-89%     HSC-66%",
+          "date": "2017-2020",
+          "summary": "",
+          "url": {
+            "label": "",
+            "href": ""
+          }
+        }
+      ]
+    },
+    "experience": {
+      "name": "Experience",
+      "columns": 1,
+      "separateLinks": true,
+      "visible": true,
+      "id": "experience",
+      "items": []
+    },
+    "volunteer": {
+      "name": "Volunteering",
+      "columns": 1,
+      "separateLinks": true,
+      "visible": true,
+      "id": "volunteer",
+      "items": []
+    },
+    "interests": {
+      "name": "Interests",
+      "columns": 3,
+      "separateLinks": true,
+      "visible": true,
+      "id": "interests",
+      "items": []
+    },
+    "languages": {
+      "name": "Languages",
+      "columns": 2,
+      "separateLinks": true,
+      "visible": true,
+      "id": "languages",
+      "items": []
+    },
+    "profiles": {
+      "name": "Profiles",
+      "columns": 3,
+      "separateLinks": true,
+      "visible": false,
+      "id": "profiles",
+      "items": [
+        {
+          "id": "g94ramxlg8ki9j8gisvrdd96",
+          "visible": true,
+          "network": "Linkedin",
+          "username": "www.linkedin.com/in/ siva-sangaran-b26b95202",
+          "icon": "linkedin",
+          "url": {
+            "label": "",
+            "href": ""
+          }
+        },
+        {
+          "id": "d7qlu89zykr17v6b78ubn2ds",
+          "visible": true,
+          "network": "Github",
+          "username": "https://github.com/Sivasangaran11",
+          "icon": "github",
+          "url": {
+            "label": "",
+            "href": "https://github.com/Sivasangaran11"
+          }
+        },
+        {
+          "id": "n7dxwvtbd7f9a7ybx2lxgjz1",
+          "visible": true,
+          "network": "Leetcode",
+          "username": "https://leetcode.com/Siva_Sangaran_Thiru",
+          "icon": "leetcode",
+          "url": {
+            "label": "",
+            "href": "https://leetcode.com/Siva_Sangaran_Thiru"
+          }
+        }
+      ]
+    },
+    "projects": {
+      "name": "Projects",
+      "columns": 1,
+      "separateLinks": true,
+      "visible": true,
+      "id": "projects",
+      "items": [
+        {
+          "id": "v9iehnesjbsuocp0du3ejm0z",
+          "visible": true,
+          "name": "Scholarship application",
+          "description": "",
+          "date": "",
+          "summary": "<p>A platform that simplifies scholarship applications with user and admin roles, centralized tracking, feedback submission, OTP verification, proper input validation, and secure authentication and authorization.</p>",
+          "keywords": [
+            ".NET Web API",
+            "Angular",
+            "SQLServer",
+            "JWT",
+            "RBAC"
+          ],
+          "url": {
+            "label": "",
+            "href": ""
+          }
+        },
+        {
+          "id": "mp4unn0ytia26jqb0u993xvm",
+          "visible": true,
+          "name": "HP Restaurant ",
+          "description": "",
+          "date": "",
+          "summary": "<p>Built a restaurant management system with features for menu ordering, table reservations, inventory tracking, and customer interactions, including proper input validation and secure JWT-based authentication and authorization.</p>",
+          "keywords": [
+            "Javascript",
+            "React",
+            "Tailwind",
+            "SocketIO",
+            "Express",
+            "MongoDB"
+          ],
+          "url": {
+            "label": "",
+            "href": ""
+          }
+        },
+        {
+          "id": "yivnre5atv4y0kq8rzy5z3no",
+          "visible": true,
+          "name": "An Enhanced Product Recommendation System",
+          "description": "",
+          "date": "",
+          "summary": "<p>This project explores a deep learning-based recommendation system that integrates text and image categorization for eCommerce platforms. By utilizing both data sources, the system enhances personalized product recommendations.</p>",
+          "keywords": [
+            "Python",
+            "Jupyter",
+            "Tensorflow",
+            "Gensim",
+            "Hybrid Recommendation"
+          ],
+          "url": {
+            "label": "",
+            "href": ""
+          }
+        }
+      ]
+    },
+    "publications": {
+      "name": "Publications",
+      "columns": 1,
+      "separateLinks": true,
+      "visible": true,
+      "id": "publications",
+      "items": [
+        {
+          "id": "cnh3l62ywu2l7xrsjggduncq",
+          "visible": true,
+          "name": "Enhancing Product Classification and Providing Recommendation using Hybrid Algorithms",
+          "publisher": "",
+          "date": "",
+          "summary": "<p>Developed and published a hybrid algorithm for accurate and personalized product recommendations, significantly improving user engagement and system scalability. Presented at ICCDS 2024 and published by IEEE.</p><p>(<a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://ieeexplore.ieee.org/document/10560417\">https://ieeexplore.ieee.org/document/10560417</a>).</p><p><br></p>",
+          "url": {
+            "label": "",
+            "href": ""
+          }
+        }
+      ]
+    },
+    "references": {
+      "name": "References",
+      "columns": 1,
+      "separateLinks": true,
+      "visible": true,
+      "id": "references",
+      "items": []
+    },
+    "skills": {
+      "name": "Skills",
+      "columns": 2,
+      "separateLinks": true,
+      "visible": true,
+      "id": "skills",
+      "items": [
+        {
+          "id": "cfkzun26jheouab8ysbiyzgw",
+          "visible": true,
+          "name": "Programming - ",
+          "description": "C#,  Javascript, Python.",
+          "level": 0,
+          "keywords": []
+        },
+        {
+          "id": "ghbgplpeoqiauoxmcr0elta1",
+          "visible": true,
+          "name": "Databases - SQLServer, MongoDB, MySQL.",
+          "description": "",
+          "level": 0,
+          "keywords": []
+        },
+        {
+          "id": "zjhano5ua5avdu3wtucozb76",
+          "visible": true,
+          "name": "Soft skills - Teamwork, Creativity, Time management.",
+          "description": "",
+          "level": 0,
+          "keywords": []
+        },
+        {
+          "id": "ogci4b9j32ggd3aogxuuhb0j",
+          "visible": true,
+          "name": "Languages - English, Tamil.",
+          "description": "",
+          "level": 0,
+          "keywords": []
+        },
+        {
+          "id": "xbaaynfbts2lec9c4ga5rer3",
+          "visible": true,
+          "name": "IT Constructs - Data structures and algorithm, Object oriented Programming, DBMS.",
+          "description": "",
+          "level": 0,
+          "keywords": []
+        },
+        {
+          "id": "utx048a2g46ktr3vi2w5u8iq",
+          "visible": true,
+          "name": "Libraries/Frameworks:  .NET, Angular, ReactJS, TensorFlow.",
+          "description": "",
+          "level": 0,
+          "keywords": []
+        }
+      ]
+    },
+    "custom": {
+      "moghozv2su6c1gplg7c1oc1b": {
+        "name": "Work Experiences",
+        "columns": 1,
+        "separateLinks": true,
+        "visible": true,
+        "id": "moghozv2su6c1gplg7c1oc1b",
+        "items": [
+          {
+            "id": "a1s5taluke0lg9smvq1xcuvi",
+            "visible": true,
+            "name": "LTIMindtree",
+            "description": "Software Engineer",
+            "date": "May 2025 - Present",
+            "location": "Chennai",
+            "summary": "<p>Underwent intensive training in .NET and Angular full-stack development, gaining foundational knowledge in building web applications and understanding software development workflows. During this time, my team and I developed a Scholarship Application Platform, where we followed Agile practices, and I served as the Scrum Master, coordinating sprints and ensuring smooth collaboration throughout the project.</p>",
+            "keywords": [],
+            "url": {
+              "label": "",
+              "href": ""
+            }
+          },
+          {
+            "id": "epb04rueir3a1c0gdn9xsmvp",
+            "visible": true,
+            "name": "Inlogic Technologies",
+            "description": "Associate software developer",
+            "date": "Feb 2025 - May 2025",
+            "location": "Chennai",
+            "summary": "<p>Received hands-on training in Angular. During my time there, I contributed to bug fixing and the development of smaller modules, gaining practical experience in frontend-backend integration, debugging, and collaborating with senior developers to implement business requirements effectively.</p>",
+            "keywords": [],
+            "url": {
+              "label": "",
+              "href": ""
+            }
+          }
+        ]
+      }
+    }
+  },
+  "metadata": {
+    "template": "rhyhorn",
+    "layout": [
+      [
+        [
+          "profiles",
+          "summary",
+          "education",
+          "experience",
+          "volunteer",
+          "custom.moghozv2su6c1gplg7c1oc1b",
+          "references",
+          "projects"
+        ],
+        [
+          "skills",
+          "interests",
+          "certifications",
+          "awards",
+          "publications",
+          "languages"
+        ]
+      ]
+    ],
+    "css": {
+      "value": "* {\n\toutline: 1px solid #000;\n\toutline-offset: 4px;\n}",
+      "visible": false
+    },
+    "page": {
+      "margin": 18,
+      "format": "a4",
+      "options": {
+        "breakLine": true,
+        "pageNumbers": true
+      }
+    },
+    "theme": {
+      "background": "#ffffff",
+      "text": "#000000",
+      "primary": "#dc2626"
+    },
+    "typography": {
+      "font": {
+        "family": "IBM Plex Serif",
+        "subset": "latin",
+        "variants": [
+          "regular",
+          "italic",
+          "600"
+        ],
+        "size": 14
+      },
+      "lineHeight": 1.5,
+      "hideIcons": false,
+      "underlineLinks": true
+    },
+    "notes": ""
+  }
+}
